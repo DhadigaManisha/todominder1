@@ -1,0 +1,11 @@
+TodoApp/
+├── backend/          (Spring Boot)
+│   ├── pom.xml
+│   └── src/
+│       └── main/
+│           ├── java/com/example/todominder/...
+│           └── resources/
+└── frontend/         (React)
+    ├── package.json
+    ├── vite.config.ts
+    └── src/
